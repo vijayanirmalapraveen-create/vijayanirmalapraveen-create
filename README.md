@@ -10,7 +10,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3A,243F67,483D8B&height=230&section=header&text=Vijaya%20Nirmala&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Lifelong%20Learner&descSize=16&descAlignY=60"/>
 
 <!-- INTRODUCTION -->
-# Hey there! 👋 I'm Vijaya Nirmala
+# Hey there! 👋 I'm Vijaya Nirmala DP
 
 ### 💜 Computer Science Engineering Student | Developer
 
